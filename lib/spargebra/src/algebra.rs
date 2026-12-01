@@ -1096,7 +1096,7 @@ fn lookup_triple_pattern_variables<'a>(
     }
     #[cfg(feature = "sparql-12")]
     if let TermPattern::Triple(o) = &pattern.object {
-        lookup_triple_pattern_variables(o, callback)
+        lookup_triple_pattern_variables(s, callback)
     }
 }
 
